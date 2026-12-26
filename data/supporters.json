@@ -251,6 +251,33 @@
       "boosts": 0,
       "gifts": 0,
       "donations": 0
+    },
+    {
+      "username": "xiingye",
+      "stars_old": 0,
+      "stars_new": 0,
+      "boosts_expired": 3,
+      "boosts": 3,
+      "gifts": 1,
+      "donations": 0
+    },
+    {
+      "username": "Zelitss",
+      "stars_old": 0,
+      "stars_new": 0,
+      "boosts_expired": 0,
+      "boosts": 0,
+      "gifts": 1,
+      "donations": 0
+    },
+    {
+      "username": "Ms_Pustota",
+      "stars_old": 0,
+      "stars_new": 0,
+      "boosts_expired": 0,
+      "boosts": 1,
+      "gifts": 0,
+      "donations": 0
     }
   ]
 }
